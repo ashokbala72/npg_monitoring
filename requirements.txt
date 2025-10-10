@@ -1,7 +1,12 @@
 streamlit
-python-dotenv
-openai>=1.0.0
-reportlab
-fpdf2
+fpdf
+scikit-learn
+joblib
+pyod
+drain3
+numpy
 pandas
-watchdog
+transformers
+torch
+numpy
+
